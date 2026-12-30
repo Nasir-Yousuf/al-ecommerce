@@ -42,6 +42,8 @@ const SLIDES = [
     secondaryLabel: 'Shop Components',
     secondaryTo: '/category/pc-build-up',
     bgClass: 'from-[#031333] via-[#07265c] to-[#0e4fa8]',
+    backdrop:
+      'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=82',
     image:
       'https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1000&q=82',
     badgeIcon: Cpu,
@@ -59,6 +61,8 @@ const SLIDES = [
     secondaryLabel: 'Shop Accessories',
     secondaryTo: '/category/computer-accessories',
     bgClass: 'from-[#041a43] via-[#0b3164] to-[#155e75]',
+    backdrop:
+      'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1600&q=82',
     image:
       'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=82',
     badgeIcon: Sparkles,
@@ -178,7 +182,19 @@ export default function HeroSlider({ onPrimaryClick }) {
               <div
                 className={`relative flex h-[450px] w-full items-center overflow-hidden bg-gradient-to-r ${slide.bgClass} sm:h-[460px] lg:h-[500px]`}
               >
-                <div className="mx-auto grid w-full max-w-[1280px] items-center gap-6 px-6 pb-14 pt-8 sm:px-10 md:grid-cols-[1.15fr_0.85fr] lg:py-12">
+                {/* Blended full-bleed background photo matching Slide 1 */}
+                <img
+                  src={slide.backdrop}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  className="pointer-events-none absolute inset-y-0 right-0 h-full w-full object-cover opacity-30 mix-blend-luminosity sm:w-[70%] sm:opacity-50 sm:mix-blend-normal"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#03122f] via-[#041a43]/90 to-[#041a43]/35 sm:via-[#041a43]/80" />
+                <div className="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-[#116cf2]/25 blur-3xl" />
+                <div className="pointer-events-none absolute -bottom-24 right-1/4 h-72 w-72 rounded-full bg-[#f3c71b]/15 blur-3xl" />
+
+                <div className="relative z-10 mx-auto grid w-full max-w-[1280px] items-center gap-6 px-6 pb-14 pt-8 sm:px-10 md:grid-cols-[1.15fr_0.85fr] lg:py-12">
                   <div className="text-left text-white">
                     <span className="inline-flex items-center gap-1.5 rounded-full border border-[#f3c71b]/60 bg-white/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#ffe260] backdrop-blur">
                       <slide.badgeIcon className="h-3.5 w-3.5" />
