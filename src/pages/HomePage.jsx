@@ -34,6 +34,7 @@ import {
 } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
 import ProductCard from '../components/ProductCard';
+import HeroSlider from '../components/HeroSlider';
 
 const TileIcon = ({ name }) => {
   const cls = 'h-6 w-6';
@@ -101,23 +102,8 @@ export default function HomePage() {
 
   return (
     <div id="top">
-      {/* Hero Banner */}
-      <section className="bg-[#041a43]">
-        <div className="mx-auto max-w-[1440px]">
-          <button
-            type="button"
-            onClick={scrollToProducts}
-            aria-label="Shop featured technology"
-            className="group relative block w-full overflow-hidden text-left focus:outline-none"
-          >
-            <img
-              src="/images/hero-banner.png"
-              alt="COUNTRYSIDE BD — Your Trusted Technology Partner. Smart Gadgets. Better Life."
-              className="block h-auto w-full object-cover transition duration-700 group-hover:scale-[1.015]"
-            />
-          </button>
-        </div>
-      </section>
+      {/* Full-width Hero Slider */}
+      <HeroSlider onPrimaryClick={scrollToProducts} />
 
       {/* Value / Trust Strip */}
       <section className="border-b border-[#dbe7f3] bg-white">
