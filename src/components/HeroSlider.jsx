@@ -96,7 +96,7 @@ export default function HeroSlider({ onPrimaryClick }) {
           <div key={slide.id} className="w-full shrink-0">
             {slide.type === 'brand' ? (
               <div
-                className={`relative flex min-h-[380px] w-full items-center overflow-hidden bg-gradient-to-r ${slide.bgClass} sm:min-h-[430px] lg:min-h-[490px]`}
+                className={`relative flex h-[450px] w-full items-center overflow-hidden bg-gradient-to-r ${slide.bgClass} sm:h-[460px] lg:h-[500px]`}
               >
                 {/* Right-side blended high-res tech studio photo */}
                 <img
@@ -112,7 +112,7 @@ export default function HeroSlider({ onPrimaryClick }) {
                 <div className="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-[#116cf2]/25 blur-3xl" />
                 <div className="pointer-events-none absolute -bottom-24 right-1/4 h-72 w-72 rounded-full bg-[#f3c71b]/15 blur-3xl" />
 
-                <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-10 sm:px-10 lg:py-14">
+                <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pb-14 pt-8 sm:px-10 lg:py-12">
                   <div className="max-w-xl text-left text-white">
                     {/* Actual crisp transparent FUSA logo */}
                     <img
@@ -176,9 +176,9 @@ export default function HeroSlider({ onPrimaryClick }) {
               </div>
             ) : (
               <div
-                className={`relative flex min-h-[380px] w-full items-center bg-gradient-to-r ${slide.bgClass} sm:min-h-[430px] lg:min-h-[490px]`}
+                className={`relative flex h-[450px] w-full items-center overflow-hidden bg-gradient-to-r ${slide.bgClass} sm:h-[460px] lg:h-[500px]`}
               >
-                <div className="mx-auto grid w-full max-w-[1280px] items-center gap-6 px-6 py-10 sm:px-10 md:grid-cols-[1.15fr_0.85fr]">
+                <div className="mx-auto grid w-full max-w-[1280px] items-center gap-6 px-6 pb-14 pt-8 sm:px-10 md:grid-cols-[1.15fr_0.85fr] lg:py-12">
                   <div className="text-left text-white">
                     <span className="inline-flex items-center gap-1.5 rounded-full border border-[#f3c71b]/60 bg-white/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#ffe260] backdrop-blur">
                       <slide.badgeIcon className="h-3.5 w-3.5" />

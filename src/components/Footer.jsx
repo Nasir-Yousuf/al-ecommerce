@@ -21,7 +21,7 @@ export default function Footer() {
           <div className="mt-4 space-y-2 text-xs text-slate-300">
             <p className="flex items-center gap-2">
               <Phone className="h-3.5 w-3.5 text-[#f3c71b]" />
-              +880 1811-200115
+              +880 1816-550751
             </p>
             <p className="flex items-center gap-2">
               <Mail className="h-3.5 w-3.5 text-[#f3c71b]" />

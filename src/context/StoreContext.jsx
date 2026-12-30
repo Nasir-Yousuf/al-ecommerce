@@ -242,7 +242,7 @@ export function StoreProvider({ children }) {
         {
           id: `m-${Date.now() + 1}`,
           sender: "admin",
-          text: "Thanks for reaching out to FUSA Care! Your message has been received. Our team is happy to assist you via WhatsApp at +880 1811-200115.",
+          text: "Thanks for reaching out to FUSA Care! Your message has been received. Our team is happy to assist you via WhatsApp at +880 1816-550751.",
           time: now,
         },
       ],

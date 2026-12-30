@@ -25,7 +25,7 @@ export default function PrivacyPage() {
     },
     {
       title: 'Contact',
-      body: 'For privacy questions, visit the Support Center or reach out to our team via WhatsApp at +880 1811-200115.',
+      body: 'For privacy questions, visit the Support Center or reach out to our team via WhatsApp at +880 1816-550751.',
     },
   ];
 
