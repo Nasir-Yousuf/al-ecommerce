@@ -85,7 +85,7 @@ export default function PcBuilderPage() {
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
           <div>
             <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#ffe260]">
-              COUNTRYSIDE BD · CUSTOM PC
+              FUSA · CUSTOM PC
             </p>
             <h1 className="mt-1 text-3xl font-extrabold sm:text-4xl">
               Build a PC that fits your needs.

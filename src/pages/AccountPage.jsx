@@ -36,7 +36,7 @@ export default function AccountPage() {
 
       <div className="mt-4">
         <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#116cf2]">
-          COUNTRYSIDE BD
+          FUSA
         </p>
         <h1 className="mt-1 text-3xl font-extrabold text-[#041a43]">
           Customer Account
@@ -67,8 +67,7 @@ export default function AccountPage() {
               </div>
 
               <p className="mt-5 rounded-2xl bg-[#eaf2ff] p-3.5 text-xs font-medium text-[#082b60]">
-                Demo storefront mode: your profile, cart, wishlist, and orders are
-                saved locally in your browser with no backend required.
+                Your profile, cart, wishlist, and orders are safely saved in this browser for seamless browsing.
               </p>
 
               <button

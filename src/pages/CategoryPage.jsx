@@ -22,7 +22,7 @@ export default function CategoryPage() {
       : {
           name: 'All Products',
           slug: 'all',
-          subtitle: 'Explore the complete COUNTRYSIDE BD collection',
+          subtitle: 'Explore the complete FUSA collection',
           image:
             'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85',
         });

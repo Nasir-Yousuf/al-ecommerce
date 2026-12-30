@@ -104,7 +104,7 @@ export default function Header() {
           <Link
             to="/"
             onClick={() => setSearchQuery('')}
-            aria-label="COUNTRYSIDE BD home"
+            aria-label="FUSA home"
             className="flex shrink-0 items-center"
           >
             <img

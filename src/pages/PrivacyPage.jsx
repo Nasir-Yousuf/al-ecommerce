@@ -13,7 +13,7 @@ export default function PrivacyPage() {
     },
     {
       title: 'Storage and access',
-      body: 'Product, order, support and account services may use secure third-party infrastructure selected by COUNTRYSIDE BD. In this frontend demo edition, cart, wishlist, profile, and orders are saved locally in your browser. Keep your account password private and sign out on shared devices.',
+      body: 'Product, order, support and account services may use secure third-party infrastructure selected by FUSA. Keep your account password private and sign out on shared devices.',
     },
     {
       title: 'Newsletter choices',
@@ -36,7 +36,7 @@ export default function PrivacyPage() {
         className="inline-flex items-center gap-1.5 text-sm font-bold text-[#116cf2] hover:underline"
       >
         <ArrowLeft className="h-4 w-4" />
-        Back to COUNTRYSIDE BD
+        Back to FUSA
       </Link>
 
       <article className="mt-4 rounded-3xl border border-[#dbe7f3] bg-white p-7 shadow-sm sm:p-10">
@@ -51,7 +51,7 @@ export default function PrivacyPage() {
         </p>
 
         <p className="mt-5 text-sm leading-relaxed text-slate-600">
-          This policy explains how COUNTRYSIDE BD handles information collected
+          This policy explains how FUSA handles information collected
           when you browse, create an account, place an order or contact support.
         </p>
 

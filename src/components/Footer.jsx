@@ -25,7 +25,7 @@ export default function Footer() {
             </p>
             <p className="flex items-center gap-2">
               <Mail className="h-3.5 w-3.5 text-[#f3c71b]" />
-              support@countryside-bd.com
+              support@fusa-tech.com
             </p>
             <p className="flex items-center gap-2">
               <MapPin className="h-3.5 w-3.5 text-[#f3c71b]" />
@@ -127,7 +127,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10 bg-[#031333]">
         <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-400 sm:flex-row sm:px-6">
-          <span>© 2026 COUNTRYSIDE BD. All rights reserved.</span>
+          <span>© 2026 FUSA. All rights reserved.</span>
           <span className="text-slate-300">
             Clear choices • Trusted technology • Customer-first service.
           </span>

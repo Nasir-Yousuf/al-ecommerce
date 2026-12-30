@@ -37,7 +37,7 @@ export default function HelpPage() {
 
       <div className="mt-4 rounded-3xl bg-gradient-to-br from-[#041a43] via-[#082b60] to-[#116cf2] p-8 text-white shadow-xl">
         <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#ffe260]">
-          COUNTRYSIDE BD SUPPORT
+          FUSA SUPPORT
         </p>
         <h1 className="mt-1 text-3xl font-extrabold sm:text-4xl">
           How can we help?

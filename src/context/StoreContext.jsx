@@ -98,7 +98,7 @@ export function StoreProvider({ children }) {
         {
           id,
           name: product.name,
-          brand: product.brand || "COUNTRYSIDE BD",
+          brand: product.brand || "FUSA",
           category: product.category || "Technology",
           price: Number(product.price || 0),
           old: product.old || null,
@@ -124,7 +124,7 @@ export function StoreProvider({ children }) {
           next.push({
             id,
             name: product.name,
-            brand: product.brand || "COUNTRYSIDE BD",
+            brand: product.brand || "FUSA",
             category: product.category || "PC Build Up",
             price: Number(product.price || 0),
             old: product.old || null,
@@ -242,7 +242,7 @@ export function StoreProvider({ children }) {
         {
           id: `m-${Date.now() + 1}`,
           sender: "admin",
-          text: "Thanks for reaching out to COUNTRYSIDE BD Care! Your ticket has been recorded locally for this demo storefront. Our team is happy to assist you via WhatsApp at +880 1811-200115.",
+          text: "Thanks for reaching out to FUSA Care! Your message has been received. Our team is happy to assist you via WhatsApp at +880 1811-200115.",
           time: now,
         },
       ],
@@ -284,7 +284,7 @@ export function StoreProvider({ children }) {
 
   const subscribeNewsletter = (email) => {
     setNewsletterSubscribed(email);
-    showToast("Subscribed to COUNTRYSIDE BD updates!", "success");
+    showToast("Subscribed to FUSA updates!", "success");
   };
 
   const cartCount = useMemo(

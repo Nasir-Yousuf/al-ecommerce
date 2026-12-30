@@ -382,11 +382,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Why COUNTRYSIDE BD */}
+      {/* Why FUSA */}
       <section className="mx-auto max-w-[1280px] px-4 pt-14 sm:px-6">
         <div className="text-center">
           <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#116cf2]">
-            Why Countryside BD
+            Why FUSA
           </p>
           <h2 className="mt-1 text-2xl font-extrabold text-[#041a43] sm:text-3xl">
             Technology should feel simple.

@@ -36,7 +36,7 @@ export default function TermsPage() {
         className="inline-flex items-center gap-1.5 text-sm font-bold text-[#116cf2] hover:underline"
       >
         <ArrowLeft className="h-4 w-4" />
-        Back to COUNTRYSIDE BD
+        Back to FUSA
       </Link>
 
       <article className="mt-4 rounded-3xl border border-[#dbe7f3] bg-white p-7 shadow-sm sm:p-10">
@@ -51,7 +51,7 @@ export default function TermsPage() {
         </p>
 
         <p className="mt-5 text-sm leading-relaxed text-slate-600">
-          These terms describe the basic conditions for using the COUNTRYSIDE BD
+          These terms describe the basic conditions for using the FUSA
           website and placing an order.
         </p>
 

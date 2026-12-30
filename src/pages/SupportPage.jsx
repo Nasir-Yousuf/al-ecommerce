@@ -43,7 +43,7 @@ export default function SupportPage() {
 
       <div className="mt-4">
         <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#116cf2]">
-          COUNTRYSIDE BD CARE
+          FUSA CARE
         </p>
         <h1 className="mt-1 text-3xl font-extrabold text-[#041a43]">
           How can we help?
@@ -179,7 +179,7 @@ export default function SupportPage() {
                     }`}
                   >
                     <p className="font-bold text-[11px] uppercase tracking-wider text-slate-500">
-                      {m.sender === 'admin' ? 'COUNTRYSIDE BD Care' : 'You'}
+                      {m.sender === 'admin' ? 'FUSA Care' : 'You'}
                     </p>
                     <p className="mt-1 leading-relaxed">{m.text}</p>
                     <p className="mt-1 text-[11px] text-slate-400">{m.time}</p>
