@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #041a43;
+  --color-brand-navy-light: #082b60;
+  --color-brand-ink: #102a43;
+  --color-brand-gold: #f3c71b;
+  --color-brand-gold-bright: #ffe260;
+  --color-brand-gold-deep: #ebb400;
+  --color-brand-blue: #116cf2;
+  --color-brand-blue-soft: #eaf2ff;
+  --color-surface-pale: #f3f6fa;
+  --color-line-soft: #dbe7f3;
+
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --navy: #102a43;
+  --blue: #2563eb;
+  --orange: #f59e0b;
+  --ink: #1f2937;
+  --pale: #f3f6fa;
+  --line: #e7edf5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--pale);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* Signature pill navigation styling matching countryside-bd */
+.cs-nav-pill {
+  background: linear-gradient(105deg, #082b60, #041a43);
+  border: 2px solid #f3c71b;
+  border-radius: 28px;
+  box-shadow: 0 8px 20px rgba(6, 26, 56, 0.24);
+}
+
+.cs-browse-btn {
+  background: linear-gradient(135deg, #ffe260, #f6c514 54%, #ebb400);
+  color: #062354;
+}
+
+.cs-browse-btn:hover,
+.cs-browse-btn[aria-expanded="true"] {
+  background: linear-gradient(135deg, #ffe980, #facf27 54%, #efa900);
+}
+
+.cs-nav-divider {
+  position: relative;
+}
+
+.cs-nav-divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  width: 1.5px;
+  height: 22px;
+  background: #f3c71b;
+  opacity: 0.9;
+}
+
+.cs-nav-divider:last-child::after {
+  display: none;
+}
+
+/* Subtle scrollbar hiding for horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth modal / drawer animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.96) translateY(8px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out both;
+}
+.animate-slide-in-right {
+  animation: slideInRight 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.animate-scale-in {
+  animation: scaleIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
