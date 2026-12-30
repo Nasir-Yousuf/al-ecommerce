@@ -108,9 +108,9 @@ export default function Header() {
             className="flex shrink-0 items-center"
           >
             <img
-              src="/countryside-bd-authenticity-logo.jpeg"
-              alt="COUNTRYSIDE BD — A Symbol of Authenticity"
-              className="h-12 w-auto object-contain sm:h-14"
+              src="/fusa-logo-dark.png"
+              alt="FUSA — Next-Gen Innovation."
+              className="h-9 w-auto object-contain sm:h-11"
             />
           </Link>
         </div>
@@ -346,9 +346,9 @@ export default function Header() {
           <aside className="absolute bottom-0 left-0 top-0 flex w-[84%] max-w-[320px] flex-col bg-white shadow-2xl">
             <div className="flex items-center justify-between border-b border-[#dbe7f3] px-4 py-3.5">
               <img
-                src="/countryside-bd-authenticity-logo.jpeg"
-                alt="COUNTRYSIDE BD"
-                className="h-10 w-auto"
+                src="/fusa-logo-dark.png"
+                alt="FUSA — Next-Gen Innovation."
+                className="h-8 w-auto object-contain"
               />
               <button
                 type="button"

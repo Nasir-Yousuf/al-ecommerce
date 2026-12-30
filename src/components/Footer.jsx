@@ -7,13 +7,13 @@ export default function Footer() {
       <div className="mx-auto grid max-w-[1280px] gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
         {/* Brand */}
         <div>
-          <div className="inline-block rounded-2xl bg-white p-2.5 shadow-md">
+          <Link to="/" className="inline-block" aria-label="FUSA home">
             <img
-              src="/countryside-bd-authenticity-logo.jpeg"
-              alt="COUNTRYSIDE BD — A Symbol of Authenticity"
-              className="h-12 w-auto object-contain"
+              src="/fusa-logo-light.png"
+              alt="FUSA — Next-Gen Innovation."
+              className="h-11 w-auto object-contain"
             />
-          </div>
+          </Link>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-300">
             Premium technology retail, designed around clearer choices, authentic
             products, and reliable customer-first service across Bangladesh.
