@@ -13,7 +13,7 @@ import {
   Truck,
   X,
 } from 'lucide-react';
-import { formatPrice } from '../data/catalog';
+import { FALLBACK_IMAGE, formatPrice } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
 
 export function CartDrawer() {
@@ -294,6 +294,10 @@ export function ProductModal() {
           <img
             src={product.image}
             alt={product.name}
+            onError={(e) => {
+              e.currentTarget.onerror = null;
+              e.currentTarget.src = FALLBACK_IMAGE;
+            }}
             className="h-64 w-full object-cover md:h-full"
           />
           {product.badge && (

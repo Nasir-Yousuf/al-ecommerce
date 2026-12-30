@@ -1,5 +1,5 @@
 import { ArrowRight, Eye, Heart, ShoppingCart } from 'lucide-react';
-import { formatPrice } from '../data/catalog';
+import { FALLBACK_IMAGE, formatPrice } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
 
 export default function ProductCard({ product }) {
@@ -21,6 +21,10 @@ export default function ProductCard({ product }) {
           src={product.image}
           alt={product.name}
           loading="lazy"
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = FALLBACK_IMAGE;
+          }}
           className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
         />
 
